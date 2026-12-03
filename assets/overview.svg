@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250">
+  <defs>
+    <linearGradient id="purpleBtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="912" height="242" rx="16" ry="16" fill="#0a0a12" stroke="#1e1b2e" stroke-width="1" filter="url(#shadow)"/>
+  <text x="460" y="48" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#a78bfa" letter-spacing="0.8">WINDOWS 10 &amp; 11 (X64) DISTRIBUTION · V1.9.4</text>
+  <text x="460" y="100" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#f8fafc">AtlasOS Playbook Setup</text>
+  <text x="460" y="135" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Verified x64 package with full setup portal and portable archive support.</text>
+  <rect x="200" y="175" width="250" height="44" rx="12" ry="12" fill="url(#purpleBtn)"/>
+  <text x="325" y="203" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Get Download · Open Portal →</text>
+  <rect x="470" y="175" width="200" height="44" rx="12" ry="12" fill="#1e1b2e" stroke="#3b3558" stroke-width="1"/>
+  <text x="570" y="203" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0" letter-spacing="1.1">UNZIP KEY 2026</text>
+</svg>
